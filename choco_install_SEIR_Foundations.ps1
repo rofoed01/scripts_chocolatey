@@ -9,7 +9,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy unrestricted
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 
 #choco installs
-choco install -y brave firefox zoom sysinternals vim vscode chocolateygui chocolatey-core.extension choco-upgrade-all-at-startup notepadplusplus curl wget openssl anki --params "/CreateDesktopIcon" git python3 terraform opentofu jq awscli azure-cli gcloudsdk --ignore-checksums openjdk obsidian 
+choco install -y brave firefox zoom sysinternals vim vscode chocolateygui chocolatey-core.extension notepadplusplus curl wget openssl anki --params "/CreateDesktopIcon" git python3 terraform opentofu jq awscli azure-cli gcloudsdk --ignore-checksums openjdk obsidian 
 
 #####################
 
